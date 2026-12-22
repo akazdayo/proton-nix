@@ -2,14 +2,14 @@
   "dwproton-bin": {
     "assets": {
       "x86_64-linux": {
-        "hash": "sha512-y2TD6JgFeC35ILrYbVbthFidoiaUyIbG90J2+KJkfkpDkvHihRS6UpfsmnUqbFBVhQJ5V84orQQtfNF87covug==",
-        "publishedAt": "2026-12-14T16:47:13Z",
-        "url": "https://dawn.wine/dawn-winery/dwproton/releases/download/dwproton-11.0-19/dwproton-11.0-19-x86_64.tar.xz"
+        "hash": "sha512-kb/XldjnkBjwaQyZRNfzUZbDekZlYQ/Mm9EPR9Orgp1YxQNVruZwv6d2VxDCHLUBmH1kNkBW82efYiO6Tl45CA==",
+        "publishedAt": "2026-12-21T14:02:53Z",
+        "url": "https://dawn.wine/dawn-winery/dwproton/releases/download/dwproton-11.0-20/dwproton-11.0-20-x86_64.tar.xz"
       }
     },
     "homepage": "https://dawn.wine/dawn-winery/dwproton",
     "versions": {
-      "x86_64-linux": "dwproton-11.0-19"
+      "x86_64-linux": "dwproton-11.0-20"
     }
   },
   "proton-cachyos-bin": {
